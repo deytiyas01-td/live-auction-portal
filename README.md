@@ -113,5 +113,5 @@ No build tools, Node.js, or backend servers are required.
 
 - **Screenshots:** *(Add screenshots of Dashboard, Live Auction Room, Explore, and Reports here)*
 - **GitHub Repository:** [https://github.com/deytiyas01-td/live-auction-portal](https://github.com/deytiyas01-td/live-auction-portal)
-- **Live Website:** `<LIVE_WEBSITE_LINK_PLACEHOLDER>`
+- **Live Website:** [https://live-auction-portal.vercel.app](https://live-auction-portal.vercel.app)
 - **Internship Submission Portal:** [https://www.freeinternships.in/blog/](https://www.freeinternships.in/blog/)
